@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥋</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <title>Dojo HTML & CSS</title>
+</head>
+<body>
+    <div class="container">
+        <h1>🥋 Dojo HTML & CSS</h1>
+        <p class="subtitle">10 Ejercicios Prácticos para Dominar el Desarrollo Web Frontend</p>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">1</div>
+                <div class="exercise-title">Tarjeta de Perfil Responsive</div>
+                <span class="difficulty facil">Fácil</span>
+            </div>
+            <div class="exercise-content">
+                <p>Crea una tarjeta de perfil de usuario con imagen circular, nombre, profesión y botones de redes sociales.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">border-radius</span>
+                        <span class="concept-tag">flexbox</span>
+                        <span class="concept-tag">box-shadow</span>
+                        <span class="concept-tag">hover effects</span>
+                        <span class="concept-tag">semantic HTML</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>Imagen de perfil circular (border-radius: 50%)</li>
+                        <li>Centrar contenido con flexbox</li>
+                        <li>3 botones de redes sociales con efecto hover</li>
+                        <li>Sombra suave en la tarjeta</li>
+                        <li>Responsive: que se adapte a móvil</li>
+                    </ul>
+                </div>
+
+                <div class="hint">Usa article, img con alt, y botones con transition para efectos suaves</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">2</div>
+                <div class="exercise-title">Navbar con Menú Hamburguesa</div>
+                <span class="difficulty medio">Medio</span>
+            </div>
+            <div class="exercise-content">
+                <p>Diseña una barra de navegación profesional que se transforme en menú hamburguesa en móvil.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">position: fixed/sticky</span>
+                        <span class="concept-tag">z-index</span>
+                        <span class="concept-tag">media queries</span>
+                        <span class="concept-tag">display: none/block</span>
+                        <span class="concept-tag">nav semántico</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>Navbar fija en la parte superior (position: sticky)</li>
+                        <li>Logo a la izquierda, menú a la derecha</li>
+                        <li>En móvil (< 768px): mostrar icono hamburguesa</li>
+                        <li>Links con efecto hover y active</li>
+                        <li>Sombra cuando se hace scroll (opcional con JS o solo CSS)</li>
+                    </ul>
+                </div>
+
+                <div class="hint">Usa @media (max-width: 768px) y display: flex con justify-content: space-between</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">3</div>
+                <div class="exercise-title">Grid de Productos con Cards</div>
+                <span class="difficulty facil">Fácil</span>
+            </div>
+            <div class="exercise-content">
+                <p>Crea un layout de tienda con productos en formato grid, cada uno con imagen, título, precio y botón.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">CSS Grid</span>
+                        <span class="concept-tag">gap</span>
+                        <span class="concept-tag">object-fit</span>
+                        <span class="concept-tag">buttons</span>
+                        <span class="concept-tag">hover scale</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>6 tarjetas de producto en grid (3 columnas en desktop, 2 en tablet, 1 en móvil)</li>
+                        <li>Imagen que ocupe todo el ancho (object-fit: cover)</li>
+                        <li>Precio destacado con color diferente</li>
+                        <li>Botón "Añadir al carrito" con efecto hover</li>
+                        <li>Efecto de zoom en la imagen al hacer hover en la card</li>
+                    </ul>
+                </div>
+
+                <div class="hint">grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) hace magia</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">4</div>
+                <div class="exercise-title">Formulario de Contacto Estilizado</div>
+                <span class="difficulty medio">Medio</span>
+            </div>
+            <div class="exercise-content">
+                <p>Diseña un formulario moderno con validación visual usando pseudo-clases CSS.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">:focus</span>
+                        <span class="concept-tag">:valid/:invalid</span>
+                        <span class="concept-tag">:required</span>
+                        <span class="concept-tag">labels</span>
+                        <span class="concept-tag">accessibility</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>Campos: nombre, email, teléfono, mensaje (textarea)</li>
+                        <li>Labels flotantes o placeholder con transición</li>
+                        <li>Border que cambie de color al enfocar (:focus)</li>
+                        <li>Indicador visual para campos válidos/inválidos</li>
+                        <li>Botón submit con loading state (puedes simular con :active)</li>
+                    </ul>
+                </div>
+
+                <div class="hint">Combina input:focus con outline y border-color. Usa input:valid para checkmark verde</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">5</div>
+                <div class="exercise-title">Hero Section con Gradiente y CTA</div>
+                <span class="difficulty facil">Fácil</span>
+            </div>
+            <div class="exercise-content">
+                <p>Crea una sección hero impactante con fondo degradado, texto centrado y llamada a la acción.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">linear-gradient</span>
+                        <span class="concept-tag">background-image</span>
+                        <span class="concept-tag">text-shadow</span>
+                        <span class="concept-tag">CTA buttons</span>
+                        <span class="concept-tag">viewport units</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>Altura de 100vh con contenido centrado vertical y horizontalmente</li>
+                        <li>Background con gradiente o imagen + overlay oscuro</li>
+                        <li>Título grande (h1) con sombra de texto</li>
+                        <li>Subtítulo descriptivo</li>
+                        <li>2 botones CTA: primario (relleno) y secundario (outline)</li>
+                    </ul>
+                </div>
+
+                <div class="hint">Usa min-height: 100vh y flexbox para centrar. Overlay con linear-gradient sobre imagen</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">6</div>
+                <div class="exercise-title">Timeline Vertical con Iconos</div>
+                <span class="concept-tag">avanzado">Avanzado</span>
+            </div>
+            <div class="exercise-content">
+                <p>Construye una línea temporal vertical con eventos, ideal para secciones "Sobre nosotros" o procesos.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">position: absolute/relative</span>
+                        <span class="concept-tag">pseudo-elements (::before/::after)</span>
+                        <span class="concept-tag">borders</span>
+                        <span class="concept-tag">transform</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>Línea vertical central usando ::before o border</li>
+                        <li>4-5 eventos con círculos/iconos sobre la línea</li>
+                        <li>Alternancia: contenido a la izquierda y derecha de la línea</li>
+                        <li>Fecha/año destacado</li>
+                        <li>Animación al hacer scroll (opcional: solo CSS con keyframes)</li>
+                    </ul>
+                </div>
+
+                <div class="hint">Usa position: relative en el contenedor y absolute en elementos. ::before para la línea</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">7</div>
+                <div class="exercise-title">Galería de Imágenes con Modal</div>
+                <span class="difficulty medio">Medio</span>
+            </div>
+            <div class="exercise-content">
+                <p>Crea una galería de fotos que se expanda en un modal al hacer clic (solo CSS con :target).</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">:target</span>
+                        <span class="concept-tag">position: fixed</span>
+                        <span class="concept-tag">opacity</span>
+                        <span class="concept-tag">transitions</span>
+                        <span class="concept-tag">overlay</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>Grid de 6-9 imágenes thumbnail</li>
+                        <li>Modal con fondo oscuro translúcido al hacer clic</li>
+                        <li>Imagen ampliada centrada en el modal</li>
+                        <li>Botón de cierre (X) funcional</li>
+                        <li>Transiciones suaves de entrada/salida</li>
+                    </ul>
+                </div>
+
+                <div class="hint">Usa <a href="#img1"> y <div id="img1"> con :target para mostrar el modal</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">8</div>
+                <div class="exercise-title">Footer Multi-columna</div>
+                <span class="difficulty facil">Fácil</span>
+            </div>
+            <div class="exercise-content">
+                <p>Diseña un footer profesional con múltiples columnas de enlaces, logo y redes sociales.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">flexbox/grid layout</span>
+                        <span class="concept-tag">listas</span>
+                        <span class="concept-tag">contrast ratio</span>
+                        <span class="concept-tag">footer semántico</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>4 columnas: Sobre nosotros, Enlaces rápidos, Legal, Newsletter</li>
+                        <li>Fondo oscuro con texto claro (contraste accesible)</li>
+                        <li>Links con hover que cambien de color</li>
+                        <li>Iconos de redes sociales</li>
+                        <li>Copyright al final centrado</li>
+                    </ul>
+                </div>
+
+                <div class="hint">En móvil, cambia a columna única con media queries. Usa footer y nav dentro</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">9</div>
+                <div class="exercise-title">Pricing Cards con Toggle</div>
+                <span class="difficulty avanzado">Avanzado</span>
+            </div>
+            <div class="exercise-content">
+                <p>Crea tarjetas de precios con un switch mensual/anual y diseño destacado para el plan recomendado.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">checkbox custom</span>
+                        <span class="concept-tag">:checked</span>
+                        <span class="concept-tag">sibling selector (~)</span>
+                        <span class="concept-tag">scale transform</span>
+                        <span class="concept-tag">variables CSS</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>3 planes de precios en flexbox/grid</li>
+                        <li>Toggle mensual/anual (usando checkbox estilizado)</li>
+                        <li>Cambio de precio según selección (puede ser con :checked + ::after)</li>
+                        <li>Plan central destacado (más grande, badge "Popular")</li>
+                        <li>Lista de características con checkmarks</li>
+                    </ul>
+                </div>
+
+                <div class="hint">input[type="checkbox"]:checked ~ .pricing-cards cambia el contenido visible</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-header">
+                <div class="exercise-number">10</div>
+                <div class="exercise-title">Página Landing Completa</div>
+                <span class="difficulty avanzado">Avanzado</span>
+            </div>
+            <div class="exercise-content">
+                <p>Proyecto integrador: combina todo lo aprendido en una landing page completa y funcional.</p>
+                
+                <div class="concepts">
+                    <h4>Conceptos a practicar:</h4>
+                    <div class="concepts-list">
+                        <span class="concept-tag">Todo lo anterior</span>
+                        <span class="concept-tag">smooth scroll</span>
+                        <span class="concept-tag">layout composition</span>
+                        <span class="concept-tag">performance</span>
+                        <span class="concept-tag">best practices</span>
+                    </div>
+                </div>
+
+                <div class="task">
+                    <h4>Tarea:</h4>
+                    <ul>
+                        <li>Navbar sticky con navegación suave (scroll-behavior: smooth)</li>
+                        <li>Hero section impactante</li>
+                        <li>Sección de características con iconos (Grid o Flexbox)</li>
+                        <li>Testimonios con cards</li>
+                        <li>Formulario de contacto</li>
+                        <li>Footer completo</li>
+                        <li>100% responsive y accesible</li>
+                    </ul>
+                </div>
+
+                <div class="hint">Planifica primero la estructura HTML semántica, luego aplica estilos progresivamente</div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
